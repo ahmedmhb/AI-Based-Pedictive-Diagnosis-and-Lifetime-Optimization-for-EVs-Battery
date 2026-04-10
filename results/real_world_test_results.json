@@ -1,0 +1,127 @@
+{
+  "simulation_days": 365,
+  "fleet_size": 10,
+  "total_predictions": 3470,
+  "critical_alerts": 0,
+  "fleet_summary": [
+    {
+      "vehicle": 1,
+      "soh": 99.92346943885424,
+      "rul": 199.2346943885424,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 2,
+      "soh": 97.97541756509312,
+      "rul": 179.75417565093124,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 3,
+      "soh": 94.91982811829944,
+      "rul": 149.19828118299435,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 4,
+      "soh": 91.88132084508456,
+      "rul": 118.8132084508456,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 5,
+      "soh": 87.86015428800856,
+      "rul": 78.60154288008559,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 6,
+      "soh": 85.03169042438688,
+      "rul": 50.316904243868805,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 7,
+      "soh": 81.76533860152686,
+      "rul": 17.653386015268637,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 8,
+      "soh": 77.87242240880627,
+      "rul": -21.275775911937274,
+      "uncertainty": 70,
+      "confidence": "MEDIUM",
+      "priority": "LOW",
+      "action": "MONITOR"
+    },
+    {
+      "vehicle": 9,
+      "soh": 74.93645706703043,
+      "rul": 198.72914134060863,
+      "uncertainty": 60,
+      "confidence": "MEDIUM",
+      "priority": "MEDIUM",
+      "action": "PLAN_MONITORING"
+    },
+    {
+      "vehicle": 10,
+      "soh": 71.76960676532642,
+      "rul": 135.3921353065283,
+      "uncertainty": 60,
+      "confidence": "MEDIUM",
+      "priority": "MEDIUM",
+      "action": "PLAN_MONITORING"
+    }
+  ],
+  "test_scenarios": [
+    {
+      "name": "Healthy Battery",
+      "soh": 95,
+      "degradation": 0.02
+    },
+    {
+      "name": "Moderate Degradation",
+      "soh": 80,
+      "degradation": 0.04
+    },
+    {
+      "name": "Critical Battery",
+      "soh": 68,
+      "degradation": 0.06
+    },
+    {
+      "name": "High Temperature Operation",
+      "soh": 85,
+      "degradation": 0.05,
+      "temp": 40
+    },
+    {
+      "name": "Cold Climate",
+      "soh": 90,
+      "degradation": 0.03,
+      "temp": 10
+    }
+  ]
+}
